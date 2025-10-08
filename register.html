@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+      <!-- Header -->
+   <!-- Header -->
+    <header>
+         <div class="container header-container">
+            <div class="logo">
+                <img src="assets/image.png" alt="Church of Pentecost Logo">
+              
+            </div>
+
+            <div class="logo">
+                        <a href="index.html" onclick="showPage('home')">Nii Okaiman English<span> Assembly(COP)</span></a>
+                    </div>
+            <nav>
+                
+               <ul class="nav-links">
+     
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About </a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        
+        <li class="dropdown">
+  <a href="ministries.html">Ministries</a>
+  <ul class="dropdown-menu">
+    <li><a href="children.html">Children's Ministry</a></li>
+    <li><a href="youth.html">Youth Ministry</a></li>
+    <li><a href="women.html">Women’s Ministry</a></li>
+    <li><a href="men.html">Men’s Ministry</a></li>
+    <li><a href="music.html">Music Ministry</a></li>
+    <li><a href="evangelism.html">Evangelism Ministry</a></li>
+   
+  </ul>
+</li>
+
+        <li><a href="sermons.html">Sermons</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="giving.html">Giving</a></li>
+        <li><a href="contact.html">Contact</a></li>
+         <li><a href="register.html">Register</a></li>
+       
+      </ul>
+       </nav>
+          <button class="mobile-menu-btn" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button> 
+        </div>
+    
+    </header>
+
+    <div id="home" class="page-content active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Welcome to Nii Okaiman English Assembly(COP)</h1>
+                <p>Join us as we worship, learn, and grow together in faith and fellowship. Everyone is welcome!</p>
+                <a href="https://www.facebook.com/share/v/1HksLRCFB2/?mibextid=wwXIfr" class="btn" data-page="services">Join Us This Sunday</a>
+            </div>
+        </section>
+
+    <!-- - Registration Page --> 
+        <section id="register" class="page">
+            <h2>Member Registration</h2>
+            <div class="form-container">
+                <form>
+                    <h3 style="text-align: center; margin-bottom: 20px;">Join Our Church Family</h3>
+                    
+                    <div class="form-group">
+                        <label for="reg-name">Full Name</label>
+                        <input type="text" id="reg-name" required>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="reg-email">Email Address</label>
+                            <input type="email" id="reg-email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reg-phone">Phone Number</label>
+                            <input type="tel" id="reg-phone" required>
+                        </div>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gender">Gender</label>
+                            <select id="gender" required>
+                                <option value="">Select</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Full Address</label>
+                        <textarea id="address" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="family">Family Members (if joining together)</label>
+                        <textarea id="family" placeholder="List names and relationships"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="membership">Membership Type</label>
+                        <select id="membership" required>
+                            <option value="">Select membership type</option>
+                            <option value="new">New Believer</option>
+                            <option value="transfer">Transfer from Another Church</option>
+                            <option value="rededication">Rededication</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="previous">Previous Church (if applicable)</label>
+                        <input type="text" id="previous">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="ministry">Ministry Interests</label>
+                        <select id="ministry" multiple size="5">
+                            <option value="children">Children's Ministry</option>
+                            <option value="youth">Youth Ministry</option>
+                            <option value="worship">Worship & Arts</option>
+                            <option value="outreach">Outreach & Missions</option>
+                            <option value="prayer">Prayer Ministry</option>
+                            <option value="hospitality">Greeting & Hospitality</option>
+                            <option value="media">Media & Technology</option>
+                        </select>
+                        <small>Hold Ctrl/Cmd to select multiple</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="testimony">Personal Testimony (Optional)</label>
+                        <textarea id="testimony" placeholder="Briefly share your faith journey"></textarea>
+                    </div>
+                    
+                    <div style="background-color: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0;">
+                        <h4>Membership Covenant</h4>
+                        <p>By submitting this form, I affirm my faith in Jesus Christ as my Lord and Savior, and I commit to participating in the life of The Church of Pentecost through regular attendance, biblical giving, and service.</p>
+                        <div style="margin-top: 15px;">
+                            <input type="checkbox" id="covenant" required>
+                            <label for="covenant">I agree to the membership covenant</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%; padding: 15px; font-size: 1.1rem;">Submit Registration</button>
+                </form>
+            </div>
+        </section>
+
+
+
+
+ <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Nii Okaiman English (COP)</h3>
+                    <p>A place to belong, believe, and become.</p>
+                    <p>Following Jesus, loving people, and serving our community since 1985.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="about.html" data-page="about">About Us</a></li>
+                        <li><a href="#" data-page="services">Services</a></li>
+                        <li><a href="#" data-page="events">Events</a></li>
+                        <li><a href="#" data-page="sermons">Sermons</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Ministries</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Children</a></li>
+                        <li><a href="#">Youth</a></li>
+                        <li><a href="#">Men's Group</a></li>
+                        <li><a href="#">Women's Group</a></li>
+                        <li><a href="#">Outreach</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <p>Subscribe to our newsletter for updates</p>
+                    <form>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                  <p>&copy; 2025 Nii Okaiman English Assembly (COP). All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

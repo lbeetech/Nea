@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>nea</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+    <!-- Header -->
+
+<header>
+  
+    <div class="container header-container">
+        <div class="logo">
+            <img src="assets/image.png" alt="Church of Pentecost Logo" />
+        </div>
+
+        <div class="logo">
+            <a href="index.html">Nii Okaiman English<span> Assembly(COP)</span></a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Navigation -->
+        <nav id="mainNav">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+
+                <li class="dropdown">
+                    <a href="ministries.html" class="dropdown-link">Ministries <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="children.html">Children's Ministry</a></li>
+                        <li><a href="youth.html">Youth Ministry</a></li>
+                        <li><a href="women.html">Women's Ministry</a></li>
+                        <li><a href="men.html">Men's Ministry</a></li>
+                        <li><a href="music.html">Music Ministry</a></li>
+                        <li><a href="evangelism.html">Evangelism Ministry</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="sermons.html">Sermons</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="giving.html">Offering</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </div>
+   
+</header>
+
+    <!-- Home Page Content -->
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider">
+      <div class="slider-track">
+        <!-- Slide 1 -->
+        <div class="slide">
+          <div class="image-container">
+            <img
+              src="assets/welcome banner.jpeg"
+              alt="People praying together"
+            />
+            <div class="image-overlay"></div>
+          </div>
+          <div class="slide-content">
+            <a
+              href="https://www.facebook.com/share/v/1HksLRCFB2/?mibextid=wwXIfr"
+              class="btn"
+              data-page="services"
+              >Join Us This Sunday</a
+            >
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+          <div class="image-container">
+            <img src="assets/all leaderes pic.jpg" alt="Cross on a hill" />
+            <div class="image-overlay"></div>
+          </div>
+          <div class="slide-content">
+            <h1>Transform Lives Through Christ</h1>
+            
+            <a
+              href="https://www.facebook.com/share/v/1HksLRCFB2/?mibextid=wwXIfr"
+              class="btn"
+              data-page="services"
+              >Join Us This Sunday</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+          <div class="image-container">
+            <img src="assets/church building.jpg" alt="Hands holding a Bible" />
+            <div class="image-overlay"></div>
+          </div>
+          <div class="slide-content">
+            <h1> Let your light shine before others, that they may see your good
+              deeds</h1>
+           
+            <a href="register.html" class="btn">Get Involved</a>
+          </div>
+        </div>
+        <!-- Slide 4 -->
+        <div class="slide">
+          <div class="image-container">
+            <img src="assets/evagelism1.jpg" alt="Hands holding a Bible" />
+            <div class="image-overlay"></div>
+          </div>
+          <div class="slide-content">
+            <h1>Be a Light in the Darkness</h1>
+            
+            <a href="#" class="btn">Get Involved</a>
+          </div>
+        </div>
+        <!-- Slide 5 -->
+        <div class="slide">
+          <div class="image-container">
+            <img src="assets/food.jpg" alt="Hands holding a Bible" />
+            <div class="image-overlay"></div>
+          </div>
+          <div class="slide-content">
+          
+               <h1>Women in Christ</h1>
+        <p>Join our women's ministry for fellowship, growth, and authentic relationships. Together we grow in faith and support one another through life's journeys.</p>
+            <a href="women.html" class="btn">Get Involved</a>
+          </div>
+        </div>
+        <!-- Slide 6 -->
+        <div class="slide">
+          <div class="image-container">
+            <img src="assets/music pic.jpg" alt="Hands holding a Bible" />
+            <div class="image-overlay"></div>
+          </div>
+          <div class="slide-content">
+            <h1>Be a Light in the Darkness</h1>
+            
+            <a href="women.html" class="btn">Get Involved</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Navigation
+      <div class="slider-nav">
+        <div class="slider-dots">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div> -->
+
+      <!-- Slider Arrows -->
+      <div class="slider-arrows">
+        <div class="arrow prev-arrow">
+          <i class="fas fa-chevron-left"></i>
+        </div>
+        <div class="arrow next-arrow">
+          <i class="fas fa-chevron-right"></i>
+        </div>
+      </div>
+    
+    </section>
+    
+    <!-- Announcements Ticker -->
+<section class="announcements-ticker">
+    <div class="ticker-container">
+        <!-- Ticker Label -->
+        <div class="ticker-label">
+            <span class="label-text">Announcements</span>
+        </div>
+        
+        <!-- Ticker Content -->
+        <div class="ticker-content">
+            <div class="ticker-track">
+                <div class="ticker-item">
+                    <span class="ticker-bullet">•</span>
+                    <a href="#" class="ticker-link">Sunday Service moved to 10 AM this week due to special event</a>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-bullet">•</span>
+                    <a href="#" class="ticker-link">Women's Ministry Breakfast this Saturday at 9 AM</a>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-bullet">•</span>
+                    <a href="#" class="ticker-link">New Members Class starts next Wednesday - Sign up now!</a>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-bullet">•</span>
+                    <a href="#" class="ticker-link">Food Drive this Sunday - Bring non-perishable items</a>
+                </div>
+                <div class="ticker-item">
+                    <span class="ticker-bullet">•</span>
+                    <a href="#" class="ticker-link">Youth Group Summer Camp registration now open</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Controls -->
+        <div class="ticker-controls">
+            <button class="ticker-control ticker-pause" aria-label="Pause ticker">
+                <span class="control-icon">❚❚</span>
+            </button>
+            <button class="ticker-control ticker-close" aria-label="Close ticker">
+                <span class="control-icon">×</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+    <!-- About Preview Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>About Our Church</h2>
+          <p>Get to know our community and beliefs</p>
+        </div>
+        <div class="about-content">
+          <div class="about-img">
+            <img src="assets/all leaderes pic.jpg" alt="Church building" />
+          </div>
+          <div class="about-text">
+            <h3>Our Story & Mission</h3>
+            <p>
+              Nii Okaiman English Assembly(COP) was established in 1985 with a
+              mission to spread God's love and serve our community. We are a
+              diverse congregation committed to following Jesus Christ and
+              making a positive impact in our world.
+            </p>
+            <a href="about.html" class="btn" data-page="about">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Steps Section -->
+    <section class="next-steps-section">
+      <div class="container">
+        <!-- Intro Text -->
+        <div class="short-about">
+          <h3 class="subtitle">Welcome To Nii Okaiman English (COP)!</h3>
+          <p class="description">
+            We are a family committed to each other's growth and establishment
+            in the faith of our Lord Jesus Christ — and this includes
+            <strong>YOU</strong>!
+          </p>
+          <p class="cta-text">
+            New here? Be sure to click the link below and we will get in touch!
+          </p>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="next-steps-grid">
+          <!-- I'm New -->
+          <div class="step-card">
+            <div class="image-placeholder">
+              <i class="fas fa-user-plus"></i>
+            </div>
+            <div class="step-card-content">
+              <img src="assets/gallery1.jpg" alt="New Member" />
+              <h3>I'm New!</h3>
+              <p>
+                New to Nii Okaimna English? We are happy to have you here and
+                would like to keep in touch with you. Click the link below and
+                we would contact you.
+              </p>
+              <a href="contact.html" class="btn">I'm New!</a>
+            </div>
+          </div>
+
+          <!-- Volunteer -->
+          <div class="step-card">
+            <div class="image-placeholder">
+              <i class="fas fa-hands-helping"></i>
+            </div>
+            <div class="step-card-content">
+              <img src="assets/gallery3.jpg" alt="New Member" />
+              <h3>Want To Volunteer?</h3>
+              <p>
+                Want to get active in church? There are many teams and ministry
+                groups you can join. Click the link below to select a team and
+                we'll be in touch.
+              </p>
+              <a href="ministries.html" class="btn">Join a Team</a>
+            </div>
+          </div>
+
+          <!-- Join Home Cell -->
+          <div class="step-card">
+            <div class="image-placeholder">
+              <i class="fas fa-home"></i>
+            </div>
+            <div class="step-card-content">
+              <img src="assets/gallery4.jpg" alt="New Member" />
+              <h3>Join A Home Cell</h3>
+              <p>
+                Aren't part of a home cell? The home cell group is a smaller
+                family in the large Graceland family. There is always a home
+                cell near you!
+              </p>
+              <a href="contact.html" class="btn">Find One</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section with Carousel -->
+    <section class="team-section">
+      <div class="container">
+        <h2 class="section-title">church Leadership</h2>
+
+        <div class="team-carousel">
+          <button class="carousel-btn prev-btn">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+
+          <div class="team-track">
+            <!-- Slide 1 -->
+            <div class="team-slide">
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/prisiding.jpeg" alt="Sarah Johnson" />
+                </div>
+                <div class="member-info">
+                  <h3>Elder Jonathan Lartey</h3>
+                  <div class="member-role">Prisiding Elder</div>
+                  <p>
+                    Elde Jonathan has been leading the Assemblyfor 5 years with
+                    passion and dedication.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/natheneil.jpg" alt="Michelle Rodriguez" />
+                </div>
+                <div class="member-info">
+                  <h3>Eld Nathaniel Amoh Boateng</h3>
+                  <div class="member-role">District Secretary</div>
+                  <p>
+                    As District Secretary, Elder Nath faithfully manages the
+                    administrative affairs of our church with diligence and
+                    excellence. His meticulous attention to detail ensures that
+                    the business of God's kingdom is conducted in good order,
+                    allowing our ministries to function smoothly and
+                    effectively.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/bra kwadwo.jpg" alt="Amanda Chen" />
+                </div>
+                <div class="member-info">
+                  <h3>Elder Emmanuel Kwadwo Akuoko</h3>
+                  <div class="member-role">Outreach Coordinator</div>
+                  <p>
+                    Kwodwo organizes our service projects and community outreach
+                    efforts.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/elder joe.jpg" alt="Jennifer Williams" />
+                </div>
+                <div class="member-info">
+                  <h3>Elder Joshua Addo Aseidu</h3>
+                  <div class="member-role">Prayer Team Leader</div>
+                  <p>
+                    Jennifer leads our prayer ministry with compassion and
+                    faithfulness.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="team-slide">
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/darko.jpg" alt="Rebecca Taylor" />
+                </div>
+                <div class="member-info">
+                  <h3>Elder Alec Darko</h3>
+                  <div class="member-role">Hospitality Coordinator</div>
+                  <p>
+                    Rebecca ensures everyone feels welcome and cared for at our
+                    events.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/eler francis.jpg" alt="Patricia Brown" />
+                </div>
+                <div class="member-info">
+                  <h3>Patricia Brown</h3>
+                  <div class="member-role">Mentorship Director</div>
+                  <p>
+                    Patricia connects women in meaningful mentoring
+                    relationships.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/eld steve.png" alt="Lisa Garcia" />
+                </div>
+                <div class="member-info">
+                  <h3>Lisa Garcia</h3>
+                  <div class="member-role">Youth</div>
+                  <p>
+                    Lisa focuses on ministry to college students and young
+                    professionals.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/elde4 sarpon.jpg" alt="Karen Martinez" />
+                </div>
+                <div class="member-info">
+                  <h3>ElderSarpon</h3>
+                  <div class="member-role">Events Coordinator</div>
+                  <p>
+                    Karen plans and executes our special events and retreats.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="team-slide">
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/elder enoch.jpg" alt="Nancy Anderson" />
+                </div>
+                <div class="member-info">
+                  <h3>Elder Enoch Aboagye</h3>
+                  <div class="member-role">Communications Director</div>
+                  <p>
+                    Nancy manages our newsletter, social media, and member
+                    communications.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img src="assets/dec nkansah.jpg" alt="Susan Thomas" />
+                </div>
+                <div class="member-info">
+                  <h3>Deacon Nkanasah</h3>
+                  <div class="member-role">Small Groups Coordinator</div>
+                  <p>
+                    Susan helps women connect through our various small group
+                    offerings.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Betty Jackson"
+                  />
+                </div>
+                <div class="member-info">
+                  <h3>Betty Jackson</h3>
+                  <div class="member-role">Senior Women's Ministry</div>
+                  <p>
+                    Betty leads our ministry to women in their golden years.
+                  </p>
+                </div>
+              </div>
+
+              <div class="team-member">
+                <div class="member-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                    alt="Dorothy White"
+                  />
+                </div>
+                <div class="member-info">
+                  <h3>Dorothy White</h3>
+                  <div class="member-role">Prayer Chain Coordinator</div>
+                  <p>
+                    Dorothy manages our 24/7 prayer chain for urgent prayer
+                    requests.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-btn next-btn">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+
+          <div class="carousel-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- Services Page Content -->
+<div id="services" class="page-content">
+  <section class="section services-section">
+    <div class="services-background"></div>
+    <div class="container">
+      <div class="section-header">
+        <h2>Weekly Services</h2>
+        <p>We offer multiple services throughout the week</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-church"></i>
+          </div>
+          <h3>Sunday Worship</h3>
+          <p>
+            Join us every Sunday for our main worship service. We gather to
+            praise God, hear biblical teaching, and encourage one another.
+          </p>
+          <p><strong>Time:</strong> 7:30 AM - 10:30 AM</p>
+          <p><strong>Location:</strong> NEA auditorium</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-pray"></i>
+          </div>
+          <h3>Prayer Meeting</h3>
+          <p>
+            Our midweek prayer meeting is a time to come together, share
+            requests, and pray for one another and our community.
+          </p>
+          <p><strong>Time:</strong> Wednesdays at 6:30 PM</p>
+          <p><strong>Location:</strong> NEA auditorium</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-bible"></i>
+          </div>
+          <h3>Bible Study</h3>
+          <p>
+            Dive deeper into God's Word with our small group Bible studies.
+            Various groups meet throughout the week.
+          </p>
+          <p><strong>Time:</strong> Multiple sessions available</p>
+          <p><strong>Location:</strong> Various rooms</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+      <section class="section" style="background-color: var(--secondary)">
+        <div class="container">
+          <div class="section-header">
+            <h2>What to Expect</h2>
+            <p>Your first visit to Nii Okaiman English (COP)</p>
+          </div>
+          <div class="about-content">
+            <div class="about-text">
+              <h3>Welcome to Our Church</h3>
+              <p>
+                We know visiting a new church can be intimidating. We want to
+                make your experience at Grace Community Church a great one!
+              </p>
+
+              <h3>When You Arrive</h3>
+              <p>
+                As you approach the church, you'll find reserved parking spots
+                for first-time visitors near the main entrance. Our greeting
+                team will meet you at the door, help you find your way around,
+                and answer any questions you may have.
+              </p>
+
+              <h3>During the Service</h3>
+              <p>
+                Our services typically last about 90 minutes. We begin with
+                worship music—a mix of contemporary songs and traditional hymns.
+                Then we share announcements about upcoming events, take an
+                offering, and listen to a message from God's Word.
+              </p>
+
+              <h3>After the Service</h3>
+              <p>
+                Stop by the Welcome Center in the lobby after service. We'd love
+                to meet you, answer any questions, and give you a small gift to
+                thank you for visiting.
+              </p>
+            </div>
+            <div class="about-img">
+              <img src="assets/church building.jpg" alt="Church service" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section
+      class="hero"
+      style="
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+          ),
+          url('assets/gallery2.jpg');
+      "
+    >
+      <div class="container">
+        <h2>Submit Your Prayer Request</h2>
+        <p>
+          Our prayer team is ready to intercede for you. Click the button below
+          to share your request.
+        </p>
+        <a href="contact.html" class="btn">Contact Us for Prayer</a>
+      </div>
+    </section>
+    <!-- Other page content would follow similar structure -->
+    <!-- Events, Sermons, Ministries, and Contact pages would be here -->
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-col">
+            <h3>Nii Okaiman English (COP)</h3>
+            <p>A place to belong, believe, and become.</p>
+            <p>
+              Following Jesus, loving people, and serving our community since
+              1985.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#" data-page="home">Home</a></li>
+              <li><a href="about.html" data-page="about">About Us</a></li>
+              <li><a href="#" data-page="services">Services</a></li>
+              <li><a href="#" data-page="events">Events</a></li>
+              <li><a href="#" data-page="sermons">Sermons</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Ministries</h3>
+            <ul class="footer-links">
+              <li><a href="#">Children</a></li>
+              <li><a href="#">Youth</a></li>
+              <li><a href="#">Men's Group</a></li>
+              <li><a href="#">Women's Group</a></li>
+              <li><a href="#">Outreach</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Connect With Us</h3>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p>Subscribe to our newsletter for updates</p>
+            <form>
+              <div class="form-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>
+            &copy; 2025 Nii Okaiman English Assembly (COP). All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+  <a
+    href="https://www.google.com/maps/dir/?api=1&destination=5.6166532,-0.2647555"
+    target="_blank"
+    class="floating-direction-btn with-text"
+  >
+    <i class="fas fa-map-marker-alt"></i> get Directions
+  </a>
+</html>

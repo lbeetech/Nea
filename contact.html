@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+      <!-- Header -->
+      <header>
+         <div class="container header-container">
+            <div class="logo">
+                <img src="assets/image.png" alt="Church of Pentecost Logo">
+              
+            </div>
+
+            <div class="logo">
+                        <a href="index.html" onclick="showPage('home')">Nii Okaiman English<span> Assembly(COP)</span></a>
+                    </div>
+            <nav>
+                
+               <ul class="nav-links">
+     
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About </a></li>
+        
+        
+        <li class="dropdown">
+  <a href="ministries.html">Ministries</a>
+  <ul class="dropdown-menu">
+    <li><a href="children.html">Children's Ministry</a></li>
+    <li><a href="youth.html">Youth Ministry</a></li>
+    <li><a href="women.html">Women’s Ministry</a></li>
+    <li><a href="men.html">Men’s Ministry</a></li>
+    <li><a href="music.html">Music Ministry</a></li>
+    <li><a href="evangelism.html">Evangelism Ministry</a></li>
+   
+  </ul>
+</li>
+
+        <li><a href="sermons.html">Sermons</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="giving.html">Giving</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+         <li><a href="register.html">Register</a></li>
+       
+      </ul>
+       </nav>
+           <button class="mobile-menu-btn" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </button> 
+        </div>
+    
+    </header>
+
+
+    <div id="home" class="page-content active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Welcome to Nii Okaiman English Assembly(COP)</h1>
+                <p>Join us as we worship, learn, and grow together in faith and fellowship. Everyone is welcome!</p>
+                <a href="https://www.facebook.com/share/v/1HksLRCFB2/?mibextid=wwXIfr" class="btn" data-page="services">Join Us This Sunday</a>
+            </div>
+        </section>
+       <!-- Prayer Content Section -->
+    <section class="prayer-content">
+        <div class="container">
+            <div class="section-title">
+                <h2>We're Here For You</h2>
+            </div>
+            
+            <div class="prayer-grid">
+                <div class="prayer-card">
+                    <div class="prayer-icon">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <h3>Personal Prayer</h3>
+                    <p>Share your personal needs and concerns. Our prayer team is dedicated to lifting you up in prayer.</p>
+                </div>
+                
+                <div class="prayer-card">
+                    <div class="prayer-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Family Prayer</h3>
+                    <p>Request prayer for your family members, relationships, and household needs.</p>
+                </div>
+                
+                <div class="prayer-card">
+                    <div class="prayer-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Healing Prayer</h3>
+                    <p>Ask for prayer for physical, emotional, or spiritual healing for yourself or loved ones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripture Section -->
+    <section class="scripture">
+        <div class="container">
+            <p>"Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God."</p>
+            <span class="verse">- Philippians 4:6 (NIV)</span>
+        </div>
+    </section>
+
+    <!-- Prayer CTA Section -->
+    <section class="prayer-cta" id="prayer-request">
+        <div class="container">
+            <h2>Submit Your Prayer Request</h2>
+            <p>Our prayer team is ready to intercede for you. Click the button below to share your request.</p>
+            <a href="contact.html" class="btn">Contact Us for Prayer</a>
+        </div>
+    </section>
+
+    <section class="contact section">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+          "
+        >
+          <div class="content">
+            <h3>Get In Touch</h3>
+            <p>
+              We'd love to hear from you! Reach out with questions, prayer
+              requests, or to learn more about our church.
+            </p>
+
+            <div style="margin-top: 30px">
+              <h4>Church Address</h4>
+              <p>123 Grace Avenue<br />Pentecost City, PC 12345</p>
+
+              <h4 style="margin-top: 20px">Contact Information</h4>
+              <p>
+                Phone: (123) 456-7890<br />Email: info@churchofpentecost.org
+              </p>
+
+              <h4 style="margin-top: 20px">Office Hours</h4>
+              <p>
+                Monday-Friday: 9:00 AM - 5:00 PM<br />Saturday: 10:00 AM - 2:00
+                PM<br />Sunday: Closed
+              </p>
+            </div>
+
+            <div style="margin-top: 30px">
+              <h4>Prayer Requests</h4>
+              <p>
+                Submit your prayer requests online or call our prayer line at
+                (123) 456-7891
+              </p>
+              <a href="#" class="btn" style="margin-top: 10px"
+                >Submit Prayer Request</a
+              >
+            </div>
+          </div>
+
+          <div class="form-container">
+            <h3>Send Us a Message</h3>
+            <form>
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject">
+                  <option value="membership">Membership Inquiry</option>
+                  <option value="prayer">Prayer Request</option>
+                  <option value="event">Event Information</option>
+                  <option value="giving">Giving Question</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" required></textarea>
+              </div>
+
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+        </div>
+
+        
+           <div class="map-modal" id="mapModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Nii Okaiman  English Assembly</h2>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.6611615779966!2d-0.26813282603048344!3d5.6169498330358865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9944e8356bcb%3A0x1fdf01cbcfe5bb88!2sCoP%20Okaiman%20English%20Assembly!5e0!3m2!1sen!2sus!4v1752053700576!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="direction-actions">
+                <button class="direction-btn open-maps" id="openMaps">
+                    <i class="fas fa-map-marked-alt"></i>
+                    Open in Google Maps
+                </button>
+                <button class="direction-btn copy-address" id="copyAddress">
+                    <i class="fas fa-copy"></i>
+                    Copy Address
+                </button>
+            </div>
+        </div>
+      
+    </section>
+ <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Nii Okaiman English (COP)</h3>
+                    <p>A place to belong, believe, and become.</p>
+                    <p>Following Jesus, loving people, and serving our community since 1985.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="about.html" data-page="about">About Us</a></li>
+                        <li><a href="#" data-page="services">Services</a></li>
+                        <li><a href="#" data-page="events">Events</a></li>
+                        <li><a href="#" data-page="sermons">Sermons</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Ministries</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Children</a></li>
+                        <li><a href="#">Youth</a></li>
+                        <li><a href="#">Men's Group</a></li>
+                        <li><a href="#">Women's Group</a></li>
+                        <li><a href="#">Outreach</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <p>Subscribe to our newsletter for updates</p>
+                    <form>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                  <p>&copy; 2025 Nii Okaiman English Assembly (COP). All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+<script src="script.js"></script>
+
+</body>
+<a href="https://www.google.com/maps/dir/?api=1&destination=5.6166532,-0.2647555"
+   target="_blank"
+   class="floating-direction-btn with-text">
+  <i class="fas fa-map-marker-alt"></i> get Directions
+</a>
+</html>
+
+
+
